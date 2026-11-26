@@ -1,4 +1,13 @@
 subject,exam,model,trial,question,subquestion,status,wall_seconds,output_tokens,math_points,max_points,strict_points,superseded,scoring_version,key_version
+japanese,2025_japanese_makeup,Inkling-2-Mini,1,1,all,completed,675.2,55629,28,34,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,1,2,all,completed,340.26,30348,17,39,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,1,3,all,completed,704.56,57558,15,27,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,2,1,all,completed,386.97,33572,12,34,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,2,2,all,completed,266.03,23707,13,39,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,2,3,all,completed,564.14,46829,17,27,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,3,1,all,output_limit,813.67,65536,0,34,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,3,2,all,completed,539.6,45435,37,39,,False,g2.0,1
+japanese,2025_japanese_makeup,Inkling-2-Mini,3,3,all,completed,657.01,53844,11,27,,False,g2.0,1
 japanese,2025_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,1,all,completed,22.4,2163,8,34,,False,g2.0,1
 japanese,2025_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,2,all,completed,28.42,2676,6,39,,False,g2.0,1
 japanese,2025_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,3,all,completed,24.29,2125,19,27,,False,g2.0,1

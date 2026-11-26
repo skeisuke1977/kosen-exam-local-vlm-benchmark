@@ -1,4 +1,13 @@
 subject,exam,model,trial,question,subquestion,status,wall_seconds,output_tokens,math_points,max_points,strict_points,superseded,scoring_version,key_version
+japanese,2026_japanese_main,Inkling-2-Mini,1,1,all,completed,650.49,54343,19,31,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,1,2,all,completed,311.84,27340,15,39,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,1,3,all,output_limit,842.27,65536,0,30,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,2,1,all,completed,321.88,27943,13,31,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,2,2,all,completed,252.32,22352,21,39,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,2,3,all,completed,822.09,64335,22,30,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,3,1,all,completed,585.63,49117,11,31,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,3,2,all,completed,678.63,55177,15,39,,False,g2.0,1
+japanese,2026_japanese_main,Inkling-2-Mini,3,3,all,output_limit,835.36,65536,0,30,,False,g2.0,1
 japanese,2026_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,1,all,completed,25.09,2344,2,31,,False,g2.0,1
 japanese,2026_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,2,all,completed,30.5,2288,7,39,,False,g2.0,1
 japanese,2026_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,3,all,completed,28.59,2218,4,30,,False,g2.0,1

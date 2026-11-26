@@ -71,6 +71,18 @@
    "completed": 174
   }
  },
+ "math|Inkling-2-Mini": {
+  "trials": {
+   "1": 99.0,
+   "2": 97.6,
+   "3": 98.6
+  },
+  "mean": 98.39999999999999,
+  "minutes_per_exam": 12.063033333333333,
+  "status": {
+   "completed": 174
+  }
+ },
  "english|qwen/qwen3.5-9b": {
   "trials": {
    "1": 67.68354430379746,
@@ -139,6 +151,18 @@
   },
   "mean": 90.32151898734178,
   "minutes_per_exam": 1.4261333333333333,
+  "status": {
+   "completed": 93
+  }
+ },
+ "english|Inkling-2-Mini": {
+  "trials": {
+   "1": 98.48101265822785,
+   "2": 99.4,
+   "3": 99.24050632911393
+  },
+  "mean": 99.04050632911392,
+  "minutes_per_exam": 6.044022222222222,
   "status": {
    "completed": 93
   }
@@ -216,6 +240,19 @@
    "completed": 171
   }
  },
+ "social|Inkling-2-Mini": {
+  "trials": {
+   "1": 89.6,
+   "2": 87.2,
+   "3": 88.8
+  },
+  "mean": 88.53333333333333,
+  "minutes_per_exam": 23.743666666666666,
+  "status": {
+   "completed": 168,
+   "output_limit": 3
+  }
+ },
  "japanese|openai/gpt-6.1-sol@cloud-reference": {
   "trials": {
    "1": 91.8
@@ -285,6 +322,19 @@
   "minutes_per_exam": 1.2621111111111112,
   "status": {
    "completed": 45
+  }
+ },
+ "japanese|Inkling-2-Mini": {
+  "trials": {
+   "1": 43.8,
+   "2": 41.4,
+   "3": 43.2
+  },
+  "mean": 42.8,
+  "minutes_per_exam": 29.531966666666666,
+  "status": {
+   "completed": 39,
+   "output_limit": 6
   }
  },
  "science|openai/gpt-6.1-sol@cloud-reference": {
@@ -360,6 +410,19 @@
   "minutes_per_exam": 4.125377777777778,
   "status": {
    "completed": 297
+  }
+ },
+ "science|Inkling-2-Mini": {
+  "trials": {
+   "1": 90.75051546391752,
+   "2": 87.51958762886598,
+   "3": 90.30721649484536
+  },
+  "mean": 89.52577319587628,
+  "minutes_per_exam": 30.689777777777778,
+  "status": {
+   "completed": 294,
+   "output_limit": 3
   }
  }
 }
