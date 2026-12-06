@@ -17,6 +17,15 @@ japanese,2026_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,2,3,all
 japanese,2026_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,3,1,all,completed,21.78,2122,5,32,,False,g2.0,1
 japanese,2026_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,3,2,all,completed,23.85,2160,14,35,,False,g2.0,1
 japanese,2026_japanese_makeup,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,3,3,all,completed,26.67,2258,0,33,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,1,1,all,completed,54.96,7917,10,32,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,1,2,all,completed,34.81,4459,8,35,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,1,3,all,completed,63.66,8628,4,33,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,2,1,all,completed,73.46,11011,18,32,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,2,2,all,completed,81.16,12182,5,35,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,2,3,all,completed,76.52,10765,8,33,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,3,1,all,completed,36.95,4913,20,32,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,3,2,all,completed,85.43,12899,16,35,,False,g2.0,1
+japanese,2026_japanese_makeup,Qwen4-35B-A3B-4bit-mlxserve,3,3,all,completed,36.87,4177,8,33,,False,g2.0,1
 japanese,2026_japanese_makeup,google/gemma-4-31b,1,1,all,timeout,1800.02,,0,32,,False,g2.0,1
 japanese,2026_japanese_makeup,google/gemma-4-31b,1,2,all,timeout,1800.01,,0,35,,False,g2.0,1
 japanese,2026_japanese_makeup,google/gemma-4-31b,1,3,all,completed,1687.34,53386,4,33,,False,g2.0,1

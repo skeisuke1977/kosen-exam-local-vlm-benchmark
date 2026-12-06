@@ -17,6 +17,15 @@ japanese,2024_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,2,3,all,c
 japanese,2024_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,3,1,all,completed,22.31,2161,4,33,,False,g2.0,1
 japanese,2024_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,3,2,all,completed,23.59,2234,4,38,,False,g2.0,1
 japanese,2024_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,3,3,all,completed,26.93,2226,8,29,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,1,1,all,completed,75.66,11367,17,33,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,1,2,all,completed,46.19,6249,12,38,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,1,3,all,completed,60.29,8260,4,29,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,2,1,all,completed,49.7,7042,12,33,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,2,2,all,completed,35.91,4543,8,38,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,2,3,all,completed,64.57,8968,21,29,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,3,1,all,completed,84.39,12821,4,33,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,3,2,all,completed,64.87,9361,16,38,,False,g2.0,1
+japanese,2024_japanese_main,Qwen4-35B-A3B-4bit-mlxserve,3,3,all,completed,74.57,10641,10,29,,False,g2.0,1
 japanese,2024_japanese_main,google/gemma-4-31b,1,1,all,completed,207.96,7988,9,33,,False,g2.0,1
 japanese,2024_japanese_main,google/gemma-4-31b,1,2,all,completed,337.32,12772,4,38,,False,g2.0,1
 japanese,2024_japanese_main,google/gemma-4-31b,1,3,all,completed,275.35,10405,8,29,,False,g2.0,1
