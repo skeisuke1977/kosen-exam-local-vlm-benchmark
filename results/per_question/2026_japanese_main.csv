@@ -8,6 +8,15 @@ japanese,2026_japanese_main,Inkling-2-Mini,2,3,all,completed,822.09,64335,22,30,
 japanese,2026_japanese_main,Inkling-2-Mini,3,1,all,completed,585.63,49117,11,31,,False,g2.0,1
 japanese,2026_japanese_main,Inkling-2-Mini,3,2,all,completed,678.63,55177,15,39,,False,g2.0,1
 japanese,2026_japanese_main,Inkling-2-Mini,3,3,all,output_limit,835.36,65536,0,30,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,1,1,all,completed,815.57,48448,20,31,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,1,2,all,completed,723.56,38897,35,39,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,1,3,all,completed,836.99,47423,23,30,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,2,1,all,completed,925.53,55016,18,31,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,2,2,all,completed,463.94,20052,35,39,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,2,3,all,completed,973.4,53628,4,30,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,3,1,all,completed,576.27,30417,17,31,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,3,2,all,completed,565.99,28604,30,39,,False,g2.0,1
+japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,3,3,all,completed,697.5,34338,21,30,,False,g2.0,1
 japanese,2026_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,1,all,completed,25.09,2344,2,31,,False,g2.0,1
 japanese,2026_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,2,all,completed,30.5,2288,7,39,,False,g2.0,1
 japanese,2026_japanese_main,Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-3.3bpw,1,3,all,completed,28.59,2218,4,30,,False,g2.0,1
