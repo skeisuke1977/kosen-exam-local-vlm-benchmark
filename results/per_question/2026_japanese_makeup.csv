@@ -8,6 +8,15 @@ japanese,2026_japanese_makeup,Inkling-2-Mini,2,3,all,output_limit,839.24,65536,0
 japanese,2026_japanese_makeup,Inkling-2-Mini,3,1,all,output_limit,816.86,65536,0,32,,False,g2.0,1
 japanese,2026_japanese_makeup,Inkling-2-Mini,3,2,all,completed,610.65,50061,15,35,,False,g2.0,1
 japanese,2026_japanese_makeup,Inkling-2-Mini,3,3,all,completed,779.62,61543,16,33,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,1,1,all,output_limit,1092.43,65536,0,32,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,1,2,all,completed,145.76,3197,11,35,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,1,3,all,completed,220.61,3903,0,33,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,2,1,all,completed,1369.24,50657,32,32,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,2,2,all,completed,444.74,13765,35,35,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,2,3,all,completed,816.01,21305,33,33,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,3,1,all,completed,1405.31,50641,24,32,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,3,2,all,completed,132.1,2452,6,35,,False,g2.0,1
+japanese,2026_japanese_makeup,Muse-Glimmer-1.5-30B-INT4-Q4_K,3,3,all,completed,714.13,18363,33,33,,False,g2.0,1
 japanese,2026_japanese_makeup,NemoChonk-Nano-95B-A7B-Preview,1,1,all,completed,370.6,16118,24,32,,False,g2.0,1
 japanese,2026_japanese_makeup,NemoChonk-Nano-95B-A7B-Preview,1,2,all,completed,378.88,16155,33,35,,False,g2.0,1
 japanese,2026_japanese_makeup,NemoChonk-Nano-95B-A7B-Preview,1,3,all,output_limit,1051.64,65536,0,33,,False,g2.0,1

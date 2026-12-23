@@ -107,6 +107,18 @@
    "completed": 174
   }
  },
+ "math|Muse-Glimmer-1.5-30B-INT4-Q4_K": {
+  "trials": {
+   "1": 100.0,
+   "2": 100.0,
+   "3": 98.2
+  },
+  "mean": 99.4,
+  "minutes_per_exam": 12.304455555555556,
+  "status": {
+   "completed": 174
+  }
+ },
  "english|qwen/qwen3.5-9b": {
   "trials": {
    "1": 67.68354430379746,
@@ -212,6 +224,18 @@
   },
   "mean": 95.42784810126582,
   "minutes_per_exam": 10.8858,
+  "status": {
+   "completed": 93
+  }
+ },
+ "english|Muse-Glimmer-1.5-30B-INT4-Q4_K": {
+  "trials": {
+   "1": 98.8,
+   "2": 95.89367088607595,
+   "3": 97.0
+  },
+  "mean": 97.23122362869198,
+  "minutes_per_exam": 6.845166666666667,
   "status": {
    "completed": 93
   }
@@ -327,6 +351,19 @@
    "completed": 171
   }
  },
+ "social|Muse-Glimmer-1.5-30B-INT4-Q4_K": {
+  "trials": {
+   "1": 92.0,
+   "2": 95.2,
+   "3": 92.8
+  },
+  "mean": 93.33333333333333,
+  "minutes_per_exam": 28.1311,
+  "status": {
+   "completed": 169,
+   "output_limit": 2
+  }
+ },
  "japanese|openai/gpt-6.1-sol@cloud-reference": {
   "trials": {
    "1": 91.8
@@ -434,6 +471,20 @@
   "status": {
    "completed": 37,
    "output_limit": 8
+  }
+ },
+ "japanese|Muse-Glimmer-1.5-30B-INT4-Q4_K": {
+  "trials": {
+   "1": 58.4,
+   "2": 79.4,
+   "3": 83.0
+  },
+  "mean": 73.6,
+  "minutes_per_exam": 32.0299,
+  "status": {
+   "completed": 43,
+   "empty_answer": 1,
+   "output_limit": 1
   }
  },
  "science|openai/gpt-6.1-sol@cloud-reference": {
@@ -546,6 +597,18 @@
   },
   "mean": 90.60481099656357,
   "minutes_per_exam": 30.55928888888889,
+  "status": {
+   "completed": 297
+  }
+ },
+ "science|Muse-Glimmer-1.5-30B-INT4-Q4_K": {
+  "trials": {
+   "1": 95.96907216494846,
+   "2": 93.9381443298969,
+   "3": 96.36907216494845
+  },
+  "mean": 95.4254295532646,
+  "minutes_per_exam": 34.35368888888889,
   "status": {
    "completed": 297
   }

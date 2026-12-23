@@ -8,6 +8,15 @@ japanese,2026_japanese_main,Inkling-2-Mini,2,3,all,completed,822.09,64335,22,30,
 japanese,2026_japanese_main,Inkling-2-Mini,3,1,all,completed,585.63,49117,11,31,,False,g2.0,1
 japanese,2026_japanese_main,Inkling-2-Mini,3,2,all,completed,678.63,55177,15,39,,False,g2.0,1
 japanese,2026_japanese_main,Inkling-2-Mini,3,3,all,output_limit,835.36,65536,0,30,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,1,1,all,completed,523.58,16073,31,31,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,1,2,all,completed,457.3,14772,34,39,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,1,3,all,completed,884.82,24637,30,30,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,2,1,all,completed,449.53,13035,31,31,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,2,2,all,completed,949.25,34503,17,39,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,2,3,all,completed,704.89,19090,30,30,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,3,1,all,completed,611.65,19628,31,31,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,3,2,all,completed,926.56,31958,37,39,,False,g2.0,1
+japanese,2026_japanese_main,Muse-Glimmer-1.5-30B-INT4-Q4_K,3,3,all,completed,645.31,16757,30,30,,False,g2.0,1
 japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,1,1,all,completed,815.57,48448,20,31,,False,g2.0,1
 japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,1,2,all,completed,723.56,38897,35,39,,False,g2.0,1
 japanese,2026_japanese_main,NemoChonk-Nano-95B-A7B-Preview,1,3,all,completed,836.99,47423,23,30,,False,g2.0,1
